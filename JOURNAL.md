@@ -32,6 +32,7 @@ Created the electrical wiring schematic (`3D printer Wiring.kicad_sch`).
 # December 25, 2026: Firmware
 **Time:** 2 hrs
 
+<img width="997" height="752" alt="firmware" src="https://github.com/user-attachments/assets/9ad7cce6-ed69-4adb-9c43-48159139be07" />
 
 
 Set up and prepared the printer firmware.
@@ -43,3 +44,5 @@ Set up and prepared the printer firmware.
 
 Completed final checks, organised the repository, and submitted the project.
 
+
+<img width="1370" height="772" alt="Final Check" src="https://github.com/user-attachments/assets/b639041c-856b-4a9f-85bd-a06a0eef5194" />
